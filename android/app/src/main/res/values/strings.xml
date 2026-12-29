@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">水槽の窓</string>
+    <string name="description">十一の水槽から選べる、動く3Dの壁紙です。触ると生きものが反応し、餌もやれます。</string>
+    <string name="no_picker">この端末では、壁紙の設定画面を開けませんでした。</string>
+    <string name="widget_description">水槽の切り替え、餌やり、水流、夜、左右に見渡すボタンの全部入り</string>
+    <string name="widget_bar_description">餌やり、水流、夜、左右に見渡すボタン</string>
+    <string name="widget_tank_description">前後の水槽へ切り替えるボタンと、いまの水槽の名前</string>
+    <string name="widget_look_description">水槽を左右に見渡すボタンだけ</string>
+    <string name="widget_feed_description">餌をやるボタンだけ</string>
+    <string name="no_pin">ホーム画面を長押しして「ウィジェット」から「水槽の窓」を選んでください。</string>
+    <string name="widget_no_wallpaper">先にアプリ「水槽の窓」を開いて、壁紙に設定してください</string>
+</resources>

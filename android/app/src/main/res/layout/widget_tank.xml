@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 絵の位置は WidgetArt.kt と揃える -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ViewFlipper android:id="@+id/art" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="noHideDescendants" android:animateFirstView="false" android:inAnimation="@anim/widget_in" android:outAnimation="@anim/widget_out">
+        <ImageView android:id="@+id/art0" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" />
+        <ImageView android:id="@+id/art1" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="fitXY" />
+    </ViewFlipper>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal">
+            <FrameLayout android:id="@+id/prev" style="@style/Tap" />
+            <FrameLayout android:id="@+id/next" style="@style/Tap" />
+        </LinearLayout>
+</FrameLayout>

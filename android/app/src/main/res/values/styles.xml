@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#051218</item>
+        <item name="android:colorBackground">#0C2B30</item>
+        <item name="colorPrimary">#051218</item>
+        <item name="colorAccent">#C9F27B</item>
+    </style>
+    <!-- 仮想ディスプレイに出す壁紙本体 -->
+    <style name="WallpaperScreen" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">#051218</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+    <style name="Tap">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/widget_press</item>
+    </style>
+</resources>
